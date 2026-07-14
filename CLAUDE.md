@@ -1,0 +1,3 @@
+- TypeScript strict. Vitest for tests.
+- No external services — everything in-memory/faked.
+- No `setInterval`. Inject `Clock`/`Rng`; never call `Date.now()` or `Math.random()` directly.
